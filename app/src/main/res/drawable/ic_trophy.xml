@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/ic_trophy.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Base du trophée -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M70,170 L130,170 L130,180 L70,180 Z" />
+
+    <!-- Pied du trophée -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M60,180 L140,180 L135,190 L65,190 Z" />
+
+    <!-- Corps principal du trophée -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M80,80 Q70,120 70,140 Q70,160 80,170 L120,170 Q130,160 130,140 Q130,120 120,80 Z" />
+
+    <!-- Poignée gauche -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M70,90 Q50,90 40,100 Q40,110 50,120 Q60,125 70,120 Z" />
+
+    <!-- Poignée droite -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M130,90 Q150,90 160,100 Q160,110 150,120 Q140,125 130,120 Z" />
+
+    <!-- Coupe supérieure -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M65,60 Q100,50 135,60 L130,80 L70,80 Z" />
+
+    <!-- Bord de la coupe -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M65,60 Q100,55 135,60 Q100,65 65,60 Z" />
+
+    <!-- Reflets brillants -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.6"
+        android:pathData="M85,70 Q90,65 95,70 L90,100 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4"
+        android:pathData="M90,120 Q95,115 100,120 L95,145 Z" />
+
+    <!-- Étoile sur le trophée -->
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M100,35 L105,50 L120,50 L108,59 L113,74 L100,65 L87,74 L92,59 L80,50 L95,50 Z" />
+
+</vector>

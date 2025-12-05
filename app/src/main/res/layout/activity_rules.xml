@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background_home">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Règles du Tournoi XO"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#00D9FF"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Le premier joueur à aligner 3 symboles (horizontal, vertical ou diagonal) gagne la partie.\n\n
+• Vous jouez contre l'ordinateur ou en mode tournoi (plusieurs parties).\n\n
+• Choisissez d'incarner X (qui commence) ou O.\n\n
+• Le tournoi se joue en 5, 10 ou 15 parties.\n\n
+• À la fin, le joueur avec le plus de victoires remporte le tournoi.\n\n
+• En cas d'égalité, c'est un match nul !\n\n
+Bonne chance !"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:lineSpacingExtra="8dp"
+            android:layout_marginBottom="40dp"/>
+
+        <Button
+            android:id="@+id/btnBackToHome"
+            android:layout_width="240dp"
+            android:layout_height="60dp"
+            android:text="Retour"
+            android:textSize="18sp"
+            android:layout_gravity="center"
+            android:backgroundTint="#FF006E"/>
+    </LinearLayout>
+</ScrollView>

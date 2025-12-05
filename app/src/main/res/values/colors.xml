@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales du thème cyberpunk -->
+    <color name="cyan">#00D9FF</color>
+    <color name="pink">#FF006E</color>
+    <color name="dark_bg">#121212</color>
+    <color name="card_bg">#1E1E1E</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="text_disabled">#666666</color>
+    <color name="winner_glow">#00FFAA</color>
+    <color name="button_secondary">#333333</color>
+</resources>

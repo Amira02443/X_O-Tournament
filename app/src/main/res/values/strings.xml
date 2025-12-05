@@ -1,0 +1,74 @@
+<resources>
+    <!-- Application name -->
+    <string name="app_name">X-O Tournament</string>
+
+    <!-- Home Screen -->
+    <string name="title_home">X-O TOURNAMENT</string>
+    <string name="subtitle_home">⚡ Préparez-vous au combat! ⚡</string>
+    <string name="choose_symbol">Choisissez votre symbole</string>
+    <string name="number_of_games">Nombre de parties</string>
+    <string name="btn_play">▶ JOUER</string>
+    <string name="btn_rules">📖 Principe du jeu</string>
+    <string name="btn_scores">🏆 Scores du dernier tournoi</string>
+
+    <!-- Game Screen -->
+    <string name="game_number">Partie %1$d / %2$d</string>
+    <string name="game_number_default">Partie 1 / 5</string>
+    <string name="current_player">Tour du joueur: %1$s</string>
+    <string name="current_player_x">Tour du joueur: X</string>
+    <string name="player_x">Joueur X</string>
+    <string name="player_o">Joueur O</string>
+    <string name="draws">Nulles</string>
+    <string name="player_wins">Joueur %1$s gagne!</string>
+    <string name="draw_game">Partie nulle!</string>
+
+    <!-- Score Labels -->
+    <string name="score_x_label">X: </string>
+    <string name="score_o_label">O: </string>
+    <string name="score_draws_label">Nulles: </string>
+    <string name="score_zero">0</string>
+
+    <!-- Tournament Results -->
+    <string name="victory_x">Victoire du joueur X!</string>
+    <string name="victory_o">Victoire du joueur O!</string>
+    <string name="tournament_tie">Égalité!</string>
+    <string name="victory_trophy">🏆</string>
+    <string name="final_score">Score final:\nX: %1$d - O: %2$d - Nulles: %3$d</string>
+    <string name="btn_save_tournament">💾 Sauvegarder le tournoi</string>
+    <string name="btn_return_home">🏠 Revenir à l\'accueil</string>
+    <string name="tournament_saved">Tournoi sauvegardé avec succès!</string>
+    <string name="save_error">Erreur lors de la sauvegarde</string>
+
+    <!-- Rules Screen -->
+    <string name="rules_title">📚 Principe du jeu X-O</string>
+    <string name="rules_intro">Le jeu X-O se joue sur une grille de 3 × 3 cases entre deux joueurs.</string>
+    <string name="rules_section_1">🎮 Règles du jeu:</string>
+    <string name="rules_point_1">• Un joueur choisit le symbole X, l\'autre choisit O</string>
+    <string name="rules_point_2">• À tour de rôle, chaque joueur place son symbole dans une case vide</string>
+    <string name="rules_point_3">• Le premier à aligner 3 symboles (ligne, colonne ou diagonale) gagne la partie</string>
+    <string name="rules_point_4">• Si toutes les cases sont remplies sans alignement, c\'est une partie nulle</string>
+    <string name="rules_section_2">🏆 Mode Tournoi:</string>
+    <string name="rules_tournament">Dans ce tournoi, plusieurs parties se succèdent automatiquement. Les scores de chaque joueur ainsi que le nombre de parties nulles sont cumulés. À la fin du tournoi, le vainqueur est déterminé par le joueur ayant remporté le plus de parties!</string>
+
+    <!-- Scores Screen -->
+    <string name="scores_title">🏆 Dernier Tournoi</string>
+    <string name="last_tournament">Dernier Tournoi</string>
+    <string name="score_x">Score Joueur X</string>
+    <string name="score_o">Score Joueur O</string>
+    <string name="saved_draws">Parties nulles</string>
+    <string name="tournament_winner">Vainqueur du tournoi</string>
+    <string name="total_games">(%1$d parties)</string>
+    <string name="no_tournament">Aucun tournoi sauvegardé</string>
+    <string name="no_saved_data">Aucun tournoi sauvegardé</string>
+
+    <!-- Common Buttons -->
+    <string name="btn_back_home">🏠 Retour à l\'accueil</string>
+
+    <!-- Symbols -->
+    <string name="symbol_x">X</string>
+    <string name="symbol_o">O</string>
+
+    <!-- Content Descriptions (for accessibility) -->
+    <string name="trophy_content_desc">Victory Trophy</string>
+
+</resources>
